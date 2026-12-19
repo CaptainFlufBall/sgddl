@@ -3,8 +3,9 @@
     {
       "name": "CaptainFlufBall",
       "percent": 100,
-      "video": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "tps": 30
+      "enjoyment": 50.0,
+      "tps": 30,
+      "video": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
     }
   ]
 }
