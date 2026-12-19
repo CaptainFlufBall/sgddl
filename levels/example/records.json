@@ -1,11 +1,7 @@
-{
-  "records": [
-    {
-      "name": "CaptainFlufBall",
-      "percent": 100,
-      "enjoyment": 50.0,
-      "tps": 30,
-      "video": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-    }
-  ]
-}
+[
+  "name": "CaptainFlufBall",
+  "percent": 100,
+  "enjoyment": 50.0,
+  "tps": 30,
+  "video": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+]
